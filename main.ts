@@ -10,33 +10,39 @@
 // Node 22+ with no dependencies and no network.
 //
 // The upgrade, and why it is built this way (judge's brief, in order):
-//   1. Single best focus. One clear upgrade only: a spoonful of smoky
-//      black garlic oil (mayu), the jet-black finishing oil ramen shops
-//      drizzle over a finished bowl. No list of additions, no hedging.
-//   2. Deliciousness. Black garlic oil is the ramen-shop move: slow-
-//      roasted garlic turned smoky, bitter-sweet and deeply savoury, so
-//      the payoff is a bowl that tastes like it came from a ramen
-//      counter, not a packet.
-//   3. Practicality. A spoonful from a jar — mayu is sold ready-made
-//      in Asian grocers and online — or made at home by frying garlic
-//      dark in oil. Any home cook can do it in seconds, no sourcing
-//      fantasy, no extra cooking step for the noodles themselves.
-//   4. Vivid detail. Concrete sensory language throughout: smoky,
-//      glossy dark ribbons swirling through the broth, a deep roasted
-//      richness in every slurp — taste, smell, colour and motion, so
-//      the finished bowl is easy to picture.
-//   5. Short and single-sentence. 167 characters, one sentence, 30
+//   1. Single best focus. One clear upgrade only: a blanket of grated
+//      cheese blistered under the grill into a golden, bubbling crust
+//      over the finished bowl. No list of additions, no hedging.
+//   2. Deliciousness. The cheese crust is the ramen-shop-gratin move:
+//      molten, gooey cheese bronzed at the edges, so the payoff is a
+//      bowl that tastes like it came from a ramen counter, not a packet.
+//   3. Practicality. Grated cheese from any supermarket and a minute
+//      under the grill (broiler) — no torch, no sourcing fantasy, no
+//      extra cooking step for the noodles themselves.
+//   4. Vivid detail. Concrete sensory language throughout: blistered,
+//      golden and bubbling, rich and gooey — taste, colour, heat and
+//      texture, so the finished bowl is easy to picture.
+//   5. Short and single-sentence. 135 characters, one sentence, 22
 //      words — well inside the 180-character gate.
 //
 // Originality. Checked against every published entry for this bounty at
-// build time: the API reported 5 submissions. Full entry texts were
-// read via /api/submissions/{id}/artifact.txt for the 2 entries with a
-// judged run; the other 3 have no judged run yet, so their published
-// submission titles were checked instead, and each title names its
-// upgrade outright. The field so far: a soy-soaked jammy egg, a poached
-// egg, a 63C onsen egg, a knob of miso butter, and chili crisp. No entry
-// uses black garlic oil, mayu, or any garlic-oil finish, and no entry
-// shares this sentence or its wording.
+// revision time (2026-12-09 ~07:30 WIB): the API reported 69
+// submissions; all 73 listed were enumerated by paging to the end of
+// next_cursor. Full entry texts were read via
+// /api/submissions/{id}/artifact.txt for the 48 entries with a judged
+// run; the other 25 have no judged run yet, so their published
+// submission titles were checked instead. The field is dominated by
+// jammy/poached/onsen/raw-yolk eggs, chili crisp, black garlic oil /
+// mayu, garlic-chilli oil, miso butter, brown butter, butter +
+// parmesan, coconut cream, peanut butter, kimchi + brine, charred
+// scallion oil, gyoza, sesame oil, shiitake powder, olive-oil sardines,
+// a fried dry noodle block, a golden shallot crown, a glass-crisp
+// noodle cake and black-vinegar pork crackling. No entry uses a
+// grilled/torched cheese crust, a cheese gratin, or any cheese topping
+// other than parmesan melted into the broth — and no entry shares this
+// sentence or its wording. (The previous revision used smoky black
+// garlic oil / mayu; that upgrade turned out to be already taken by
+// three entries, so it was replaced wholesale.)
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -45,7 +51,7 @@ import { join } from "node:path";
 const MAX_CHARS = 180;
 
 const sentence =
-  "Finish the bowl with a spoonful of smoky black garlic oil, its glossy dark ribbons swirling through the broth to give every slurp a deep, roasted, ramen-shop richness.";
+  "Blister a blanket of grated cheese under the grill until golden and bubbling, turning the packet into a rich, gooey, ramen-shop gratin.";
 
 // Validate the candidate sentence against the gate in RULES.txt:
 // UTF-8 text of 1 to 180 characters, not only white space. On top of

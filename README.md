@@ -8,11 +8,11 @@ Entry for the make.fun bounty [One Instant Noodle Pack, One Genius Upgrade](http
 
 ## The entry
 
-One mouth-watering plain-text sentence (167 characters) describing the single best real-world upgrade to turn a packet of instant noodles into a restaurant-grade bowl:
+One mouth-watering plain-text sentence (135 characters) describing the single best real-world upgrade to turn a packet of instant noodles into a restaurant-grade bowl:
 
-> Finish the bowl with a spoonful of smoky black garlic oil, its glossy dark ribbons swirling through the broth to give every slurp a deep, roasted, ramen-shop richness.
+> Blister a blanket of grated cheese under the grill until golden and bubbling, turning the packet into a rich, gooey, ramen-shop gratin.
 
-The upgrade is a spoonful of smoky black garlic oil (mayu) — the jet-black finishing oil ramen shops drizzle over a finished bowl. One clear upgrade, no list, no hedging: smoky, glossy dark ribbons swirling through the broth, a deep roasted richness in every slurp. Practical for any home cook (a spoonful from a jar, or garlic fried dark in oil) and vivid enough to picture the finished bowl.
+The upgrade is a grilled cheese crust — a blanket of grated cheese blistered golden and bubbling under the grill over the finished bowl, like a ramen-shop gratin. One clear upgrade, no list, no hedging: blistered, golden, bubbling, rich and gooey. Practical for any home cook (grated cheese from any supermarket, a minute under the grill) and vivid enough to picture the finished bowl.
 
 ## How it runs
 
@@ -24,7 +24,7 @@ node main.ts
 
 ## Originality check
 
-Checked against every published entry for this bounty at build time (2026-12-09 ~07:15 WIB): the API reported 5 submissions. Full entry texts were read for the 2 entries with a judged run; the other 3 have no judged run yet, so their published submission titles (each naming its upgrade) were checked instead. The field so far: a soy-soaked jammy egg, a poached egg, a 63°C onsen egg, a knob of miso butter, and chili crisp. No entry uses black garlic oil or any garlic-oil finish, and no entry shares this sentence.
+Checked against every published entry for this bounty at revision time (2026-12-09 ~07:30 WIB): the API reported 69 submissions and all 73 listed were enumerated by paging until `next_cursor` was exhausted. Full entry texts were read for the 48 entries with a judged run; the other 25 have no judged run yet, so their published submission titles were checked instead. The field is dominated by jammy/poached/onsen/raw-yolk eggs, chili crisp, black garlic oil / mayu, garlic-chilli oil, miso butter, brown butter, butter + parmesan, coconut cream, peanut butter, kimchi + brine, charred scallion oil, gyoza, sesame oil, shiitake powder, olive-oil sardines, a fried dry noodle block, a golden shallot crown, a glass-crisp noodle cake and black-vinegar pork crackling. No entry uses a grilled/torched cheese crust or cheese gratin, and no entry shares this sentence. (The first version of this entry used smoky black garlic oil / mayu; that upgrade turned out to be already taken by three entries, so it was replaced wholesale with the cheese crust.)
 
 ## License
 
